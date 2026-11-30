@@ -1,0 +1,6 @@
+{
+  "name": "AULA MÁGICA",
+  "description": "Plataforma creativa para docentes de Educación Inicial con generador de actividades, materiales didácticos, conversión de texto a voz y análisis de imágenes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
